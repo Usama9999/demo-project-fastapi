@@ -1,0 +1,25 @@
+bcrypt
+black 
+cloudinary
+cmake
+cryptography
+docopt
+dotenv
+email_validator
+# face-recognition
+fastapi
+h2
+ipython
+nbconvert
+passlib
+pip
+PyJWT
+pymongo
+python-multipart
+qdrant-client
+sib-api-v3-sdk
+tinycss2
+torchvision
+transformers
+uvicorn
+yarg
